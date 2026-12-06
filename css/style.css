@@ -1001,3 +1001,10 @@ footer p {
 
 }
 
+.logo img {
+    width: 120px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+}
+
